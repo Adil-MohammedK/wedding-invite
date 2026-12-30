@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="paper" cx="50%" cy="48%" r="80%">
+      <stop offset="0" stop-color="#fffdfb"/>
+      <stop offset="1" stop-color="#f6f0ed"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#c69b8d" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#c69b8d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leftDoor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#670e10"/>
+      <stop offset=".62" stop-color="#761b1d"/>
+      <stop offset="1" stop-color="#621819"/>
+    </linearGradient>
+    <linearGradient id="rightDoor" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#670e10"/>
+      <stop offset=".62" stop-color="#761b1d"/>
+      <stop offset="1" stop-color="#621819"/>
+    </linearGradient>
+    <linearGradient id="doorGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e47c61" stop-opacity=".12"/>
+      <stop offset=".5" stop-color="#e47c61" stop-opacity="0"/>
+      <stop offset="1" stop-color="#e47c61" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#paper)"/>
+  <ellipse cx="600" cy="320" rx="480" ry="380" fill="url(#glow)"/>
+  <circle cx="45" cy="-35" r="205" fill="none" stroke="#c69b8d" stroke-opacity=".1" stroke-width="24"/>
+  <circle cx="45" cy="-35" r="178" fill="none" stroke="#c69b8d" stroke-opacity=".08"/>
+
+  <g fill="#563d38" font-family="Georgia,serif">
+    <text x="46" y="46" font-size="25" letter-spacing="3">A <tspan fill="#a96866">&amp;</tspan> R</text>
+  </g>
+  <text x="1153" y="39" text-anchor="end" fill="#82716b" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">NIKKAH &amp; RECEPTION · 9 &amp; 10 JANUARY 2027</text>
+
+  <g fill="#a96866">
+    <path d="M259 114l2.5 7.5 7.5 2.5-7.5 2.5-2.5 7.5-2.5-7.5-7.5-2.5 7.5-2.5z" opacity=".55"/>
+    <path d="M939 76l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" opacity=".48"/>
+    <path d="M1020 539l2.5 7.5 7.5 2.5-7.5 2.5-2.5 7.5-2.5-7.5-7.5-2.5 7.5-2.5z" opacity=".4"/>
+    <path d="M326 516l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" opacity=".42"/>
+  </g>
+  <g fill="#e4b7b2" stroke="#b47774" stroke-width="1" opacity=".78">
+    <path d="M188 110c-11-8-7-25 4-28 9-2 14 9 10 18-3 6-9 10-14 10z"/>
+    <path d="M1040 154c-11-8-7-25 4-28 9-2 14 9 10 18-3 6-9 10-14 10z"/>
+    <path d="M197 454c-11-8-7-25 4-28 9-2 14 9 10 18-3 6-9 10-14 10z"/>
+  </g>
+
+  <g transform="translate(385 77)">
+    <rect x="4" y="6" width="430" height="480" fill="#563d38" opacity=".12"/>
+    <rect width="430" height="480" fill="#621819"/>
+    <rect width="215" height="480" fill="url(#leftDoor)"/>
+    <rect x="215" width="215" height="480" fill="url(#rightDoor)"/>
+    <rect width="430" height="480" fill="url(#doorGlow)"/>
+    <rect x="1" y="1" width="428" height="478" fill="none" stroke="#5b1719" stroke-opacity=".4"/>
+    <rect x="16" y="16" width="198" height="448" fill="none" stroke="#f8e2d3" stroke-opacity=".76" stroke-width="1.2"/>
+    <rect x="216" y="16" width="198" height="448" fill="none" stroke="#f8e2d3" stroke-opacity=".76" stroke-width="1.2"/>
+    <path d="M215 0v480" stroke="#412224" stroke-opacity=".45"/>
+    <path d="M216 0v480" stroke="#fff" stroke-opacity=".16"/>
+    <g fill="#f1d3b8" stroke="#d4aa89" stroke-width="1">
+      <circle cx="7" cy="130" r="4"/><circle cx="7" cy="240" r="4"/><circle cx="7" cy="350" r="4"/>
+      <circle cx="423" cy="130" r="4"/><circle cx="423" cy="240" r="4"/><circle cx="423" cy="350" r="4"/>
+    </g>
+    <g fill="#f6d0c0" opacity=".78">
+      <g transform="translate(44 68)">
+        <circle cy="-7" r="6"/><circle cx="7" r="6"/><circle cy="7" r="6"/><circle cx="-7" r="6"/><circle r="3" fill="#b89058"/>
+      </g>
+      <g transform="translate(386 408) scale(.8)">
+        <circle cy="-7" r="6"/><circle cx="7" r="6"/><circle cy="7" r="6"/><circle cx="-7" r="6"/><circle r="3" fill="#b89058"/>
+      </g>
+    </g>
+    <g text-anchor="middle">
+      <text x="215" y="173" fill="#f0d7c9" font-family="Arial,sans-serif" font-size="9" letter-spacing="2.2">THE WEDDING OF</text>
+      <text x="215" y="264" fill="#fff4eb" font-family="Georgia,serif" font-size="54">Adil <tspan fill="#f0c7b5" font-style="italic">&amp;</tspan> Rida</text>
+      <text x="215" y="310" fill="#f0d7c9" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">9 · 10 JANUARY 2027</text>
+      <rect x="126" y="326" width="178" height="44" fill="#744747" fill-opacity=".86" stroke="#f8e2d3" stroke-opacity=".88"/>
+      <text x="205" y="353" fill="#fffaf6" font-family="Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1">Open invitation</text>
+      <path d="M265 348h13m-5-5 5 5-5 5" fill="none" stroke="#fffaf6" stroke-width="1.5"/>
+      <text x="215" y="393" fill="#f0d7c9" font-family="Arial,sans-serif" font-size="7" letter-spacing="1.8">TAP TO UNFOLD</text>
+    </g>
+  </g>
+
+  <text x="46" y="603" fill="#82716b" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">WITH LOVE, ADIL &amp; RIDA</text>
+  <text x="1153" y="603" text-anchor="end" fill="#82716b" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">MALAPPURAM, KERALA</text>
+</svg>
